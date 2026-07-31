@@ -1,4 +1,5 @@
 # 🛒 eCommerce Data Analysis — Portfolio Project
+(NB: All files was created by using AI Assisted Tools)
 
 **Source:** [Global E-Commerce Dataset (+1M Records, 2024–2026)](https://www.kaggle.com/datasets/akrambelha/global-e-commerce-dataset-1m-records-20242026) by Akram Belhadi on Kaggle  
 **Dataset Size:** 1,000,123 rows · 62 columns · 410 MB  
